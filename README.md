@@ -1,4 +1,4 @@
-
+<img width="1358" height="722" alt="dashboard" src="https://github.com/user-attachments/assets/55e7eadc-2582-40b4-b390-1a5bfcb3f2f1" />
 # IntelliML — Machine Learning Workspace
 
 IntelliML is an interactive machine-learning platform that allows users to upload CSV datasets, explore data, train machine-learning models, evaluate their performance, and track experiments through a unified web interface.
@@ -6,13 +6,13 @@ IntelliML is an interactive machine-learning platform that allows users to uploa
 ## Screenshots
 
 ### Dashboard
-<img width="1358" height="722" alt="dashboard" src="https://github.com/user-attachments/assets/e71d3de9-613b-4d3a-8dc7-48bf09f12949" />
+<img width="1358" height="722" alt="dashboard" src="https://github.com/user-attachments/assets/8445bdc5-0073-4046-9431-129376a836f1" />
 
 ### Dataset Preview
-<img width="1051" height="428" alt="dataset" src="https://github.com/user-attachments/assets/c32264ba-b0c0-407d-a4b9-2249bcaea1c8" />
+<img width="1051" height="428" alt="dataset" src="https://github.com/user-attachments/assets/e83698df-41be-4903-b746-952fe3c78224" />
 
 ### Model Training Results
-<img width="1070" height="204" alt="results" src="https://github.com/user-attachments/assets/1d21f961-6f51-4c5f-803d-cbdc3d098bdc" />
+<img width="1070" height="204" alt="results" src="https://github.com/user-attachments/assets/774b45e8-bc63-47b8-87be-d53b96f344e5" />
 
 ## Features
 
@@ -88,7 +88,7 @@ See [DEPLOYMENT.md](docs/DEPLOYMENT.md) for HTTPS and server deployment.
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/Sooraj3045/IntelliML.git
 cd IntelliML
 ```
 
@@ -158,7 +158,3 @@ Algorithm ids: `logistic_regression`, `linear_regression`, `random_forest`, `dec
 See [ROADMAP.md](docs/ROADMAP.md) for planned improvements.
 
 Planned areas include model export, prediction APIs, authentication, background training jobs and hyper-parameter tuning.
-
-## License
-
-License not yet specified.
