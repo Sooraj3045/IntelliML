@@ -1,5 +1,4 @@
-<img width="1358" height="722" alt="dashboard" src="https://github.com/user-attachments/assets/55e7eadc-2582-40b4-b390-1a5bfcb3f2f1" />
-# IntelliML — Machine Learning Workspace
+### IntelliML — Machine Learning Workspace
 
 IntelliML is an interactive machine-learning platform that allows users to upload CSV datasets, explore data, train machine-learning models, evaluate their performance, and track experiments through a unified web interface.
 
